@@ -2,6 +2,8 @@
 
 **Platform & Quality Engineering Leader.** I build internal developer platforms and quality systems that help engineering teams ship quickly without breaking things.
 
+**I'm open to work:** Head of, Senior Engineering Manager, Engineering Manager, or Staff-level roles in Platform Engineering, Developer Experience, or Quality Engineering · Berlin or remote
+
 📬 [LinkedIn](https://www.linkedin.com/in/moataz-nabil/) · [Blog](https://moatazeldebsy.github.io/) · [Twitter / X](https://x.com/Moatazeldebsy)
 
 ## What I bring
