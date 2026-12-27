@@ -25,6 +25,7 @@
 - **[claude-metrics-viewer](https://github.com/moatazeldebsy/claude-metrics-viewer)**: an open-source dashboard for Claude Code adoption, usage, and cost, for one developer or a whole organization. It runs standalone or as a Backstage plugin.
 - **[Mobile-DevOps-Playbook](https://github.com/moatazeldebsy/Mobile-DevOps-Playbook)**: companion code for my Packt book.
 - **[Appium-Server-GitHub-Action](https://github.com/moatazeldebsy/Appium-Server-GitHub-Action)** ![GitHub stars](https://img.shields.io/github/stars/moatazeldebsy/Appium-Server-GitHub-Action?style=flat&label=%E2%98%85): runs an Appium server inside GitHub Actions for mobile CI.
+- **[mobilewright-action](https://github.com/moatazeldebsy/mobilewright-action)**: runs [MobileWright](https://github.com/mobile-next/mobilewright) tests in GitHub Actions on an Android emulator, an iOS simulator, or a device cloud, with a results summary and HTML report.
 
 ### Quality Engineering & AI
 
