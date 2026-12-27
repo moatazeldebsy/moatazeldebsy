@@ -22,6 +22,7 @@
 ### Platform Engineering & Developer Experience
 
 - **[100 Days of Platform Engineering & DevEx](https://moatazeldebsy.github.io/100-days/platform)**: a free curriculum I wrote, with 100 hands-on lessons in 10 phases covering the operating model, golden paths, and the core capabilities of a developer platform.
+- **[claude-metrics-viewer](https://github.com/moatazeldebsy/claude-metrics-viewer)**: an open-source dashboard for Claude Code adoption, usage, and cost, for one developer or a whole organization. It runs standalone or as a Backstage plugin.
 - **[Mobile-DevOps-Playbook](https://github.com/moatazeldebsy/Mobile-DevOps-Playbook)**: companion code for my Packt book.
 - **[Appium-Server-GitHub-Action](https://github.com/moatazeldebsy/Appium-Server-GitHub-Action)** ![GitHub stars](https://img.shields.io/github/stars/moatazeldebsy/Appium-Server-GitHub-Action?style=flat&label=%E2%98%85): runs an Appium server inside GitHub Actions for mobile CI.
 
